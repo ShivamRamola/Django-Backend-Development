@@ -1,0 +1,3 @@
+Make Virtual Env:- python -m venv myEnv
+Create Project :- django-admin startproject dj1
+Change dir :- python manage.py startapp blog
